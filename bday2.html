@@ -1,0 +1,1021 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Happy Birthday ??</title><meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet"><style>
+  
+body{
+  
+  margin:0;
+  
+  font-family:'Poppins',sans-serif;
+  
+  background:linear-gradient(180deg,#020024,#090979,#1b1b3a);
+  
+  color:#fff;
+  
+  overflow-x:hidden;
+  
+}
+  
+
+  
+section{
+  
+  min-height:100vh;
+  
+  display:none;
+  
+  justify-content:center;
+  
+  align-items:center;
+  
+  padding:2rem;
+  
+  text-align:center;
+  
+}
+  
+
+  
+section.active{display:flex}
+  
+
+  
+.card{
+  
+  background:white;
+  
+  max-width:700px;
+  
+  width:100%;
+  
+  padding:2.5rem;
+  
+  border-radius:22px;
+  
+  box-shadow:0 20px 40px rgba(0,0,0,0.08);
+  
+}
+  
+
+  
+h1{
+  
+  font-size:clamp(2.4rem,6vw,3.6rem);
+  
+  color:#ff6fae;
+  
+}
+  
+
+  
+h2{
+  
+  font-size:2.2rem;
+  
+  color:#7b9cff;
+  
+}
+  
+
+  
+p{
+  
+  margin-top:1.5rem;
+  
+  font-size:1.15rem;
+  
+  line-height:1.8;
+  
+}
+  
+
+  
+.btn{
+  
+  margin-top:2.2rem;
+  
+  padding:0.9rem 2.2rem;
+  
+  border:none;
+  
+  border-radius:30px;
+  
+  background:#ff6fae;
+  
+  color:white;
+  
+  font-size:1rem;
+  
+  cursor:pointer;
+  
+}
+  
+.btn:hover{opacity:0.9}
+  
+
+  
+.gif{
+  
+  margin:2rem auto;
+  
+  width:140px;
+  
+  border-radius:18px;
+  
+}
+  
+
+  
+.nav{
+  
+  display:flex;
+  
+  justify-content:space-between;
+  
+  margin-top:2rem;
+  
+}
+  
+/* Make effects visible */
+  
+.corner-balloons,
+  
+#confetti{
+  
+  position:fixed;
+  
+  inset:0;
+  
+  pointer-events:none;
+  
+  z-index:1;
+  
+}
+  
+
+  
+/* Balloons */
+  
+.corner-balloons span{
+  
+  position:absolute;
+  
+  bottom:-60px;
+  
+  width:30px;
+  
+  height:40px;
+  
+  border-radius:50%;
+  
+  animation:floatUp 10s linear infinite;
+  
+  opacity:0.7;
+  
+}
+  
+
+  
+.corner-balloons.left span{ left:15px; }
+  
+.corner-balloons.right span{ right:15px; }
+  
+
+  
+.corner-balloons span::after{
+  
+  content:'';
+  
+  position:absolute;
+  
+  width:2px;
+  
+  height:30px;
+  
+  background:#bbb;
+  
+  top:40px;
+  
+  left:50%;
+  
+}
+  
+
+  
+@keyframes floatUp{
+  
+  from{ transform:translateY(0); }
+  
+  to{ transform:translateY(-120vh); }
+  
+}
+  
+
+  
+/* Keep cards above effects */
+  
+.card{ position:relative; z-index:2; }
+  
+/* Stars */
+  
+.stars{
+  
+  position:fixed;
+  
+  inset:0;
+  
+  background:
+  
+    radial-gradient(2px 2px at 20% 30%, #fff, transparent),
+  
+    radial-gradient(1.5px 1.5px at 70% 20%, #fff, transparent),
+  
+    radial-gradient(2px 2px at 40% 80%, #fff, transparent),
+  
+    radial-gradient(1px 1px at 90% 60%, #fff, transparent),
+  
+    radial-gradient(1.5px 1.5px at 10% 70%, #fff, transparent);
+  
+  animation:twinkle 6s infinite alternate;
+  
+  z-index:0;
+  
+}
+  
+
+  
+@keyframes twinkle{
+  
+  from{opacity:0.6}
+  
+  to{opacity:1}
+  
+}
+  
+
+  
+/* Card glow for night theme */
+  
+.card{
+  
+  background:rgba(255,255,255,0.1);
+  
+  backdrop-filter:blur(10px);
+  
+  color:#fff;
+  
+}
+  
+
+  
+/* Keep content above stars */
+  
+section, .card{ position:relative; z-index:2; }
+  
+/* Cake Stickers */
+  
+.cake-sticker{
+  
+  display:block;
+  
+  margin:1.6rem auto;
+  
+  animation:softPop 1.4s ease;
+  
+}
+  
+
+  
+/* Chibi style */
+  
+.cake-sticker.chibi{
+  
+  width:190px;
+  
+  border-radius:22px;
+  
+  box-shadow:0 12px 28px rgba(255,182,193,0.35);
+  
+}
+  
+
+  
+/* Minimal style */
+  
+.cake-sticker.minimal{
+  
+  width:160px;
+  
+  opacity:0.9;
+  
+  filter:drop-shadow(0 8px 16px rgba(255,255,255,0.25));
+  
+}
+  
+
+  
+@keyframes softPop{
+  
+  from{
+  
+    opacity:0;
+  
+    transform:scale(0.85);
+  
+  }
+  
+  to{
+  
+    opacity:1;
+  
+    transform:scale(1);
+  
+  }
+  
+}
+  
+/* Page 4 Love Sticker */
+  
+.love-sticker{
+  
+  display:block;
+  
+  margin:1.8rem auto;
+  
+  width:260px;
+  
+  max-width:90%;
+  
+  border-radius:24px;
+  
+  animation:softFloat 3s ease-in-out infinite;
+  
+  box-shadow:
+  
+    0 12px 30px rgba(255,182,193,0.35),
+  
+    0 0 25px rgba(255,255,255,0.15);
+  
+}
+  
+
+  
+/* Gentle romantic float */
+  
+@keyframes softFloat{
+  
+  0%,100%{
+  
+    transform:translateY(0);
+  
+  }
+  
+  50%{
+  
+    transform:translateY(-8px);
+  
+  }
+  
+}
+  
+/* Couple GIF styling */
+  
+.couple-gif{
+  
+  width:150px;
+  
+  max-width:80%;
+  
+  margin:20px auto;
+  
+  display:block;
+  
+  border-radius:20px;
+  
+  box-shadow:
+  
+    0 14px 30px rgba(255,105,180,0.35),
+  
+    0 0 20px rgba(255,255,255,0.15);
+  
+  animation:softPop 1.2s ease;
+  
+}
+  
+
+  
+/* Floating romantic hearts GIF */
+  
+.heart-gif{
+  
+  width:120px;
+  
+  margin:18px auto;
+  
+  display:block;
+  
+  animation:softFloat 3s ease-in-out infinite;
+  
+}
+  
+/* Fade + Type animation */
+  
+.typing-line{
+  
+  opacity:0;
+  
+  transform:translateY(6px);
+  
+  animation:fadeIn 0.6s forwards;
+  
+}
+  
+
+  
+@keyframes fadeIn{
+  
+  to{
+  
+    opacity:1;
+  
+    transform:translateY(0);
+  
+  }
+  
+}
+  
+
+  
+/* Cursor */
+  
+.typing::after{
+  
+  content:"|";
+  
+  margin-left:4px;
+  
+  animation:blink 1s infinite;
+  
+}
+  
+
+  
+@keyframes blink{
+  
+  0%,50%,100%{opacity:1}
+  
+  25%,75%{opacity:0}
+  
+}
+  /* Shooting stars (Page 5 only) */
+.shooting-stars{
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:1;
+  overflow:hidden;
+}
+
+.shooting-star{
+  position:absolute;
+  width:120px;
+  height:2px;
+  background:linear-gradient(90deg, white, transparent);
+  opacity:0.8;
+  transform:rotate(-45deg);
+  animation:shoot 1.4s linear forwards;
+}
+
+@keyframes shoot{
+  from{
+    transform:translate(0,0) rotate(-45deg);
+    opacity:1;
+  }
+  to{
+    transform:translate(-500px,500px) rotate(-45deg);
+    opacity:0;
+  }
+}
+/* Heartbeat glow */
+.heartbeat{
+  animation:heartbeat 1.8s infinite;
+  text-shadow:
+    0 0 10px rgba(255,182,193,0.6),
+    0 0 25px rgba(255,105,180,0.8);
+}
+
+@keyframes heartbeat{
+  0%,100%{ transform:scale(1); }
+  50%{ transform:scale(1.06); }
+}
+  /* Secret Message */
+.secret-box{
+  margin-top:2rem;
+  padding:1.5rem;
+  border-radius:20px;
+  background:rgba(255,255,255,0.12);
+  backdrop-filter:blur(10px);
+  cursor:pointer;
+  transition:0.4s;
+}
+
+.secret-text{
+  filter:blur(8px);
+  opacity:0.6;
+  transition:0.6s ease;
+}
+
+.secret-box.unlocked .secret-text{
+  filter:blur(0);
+  opacity:1;
+}
+
+.secret-hint{
+  display:block;
+  margin-top:0.8rem;
+  font-size:0.9rem;
+  opacity:0.75;
+}
+/* Name Reveal */
+.fireworks-name{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:3rem;
+  font-weight:600;
+  color:#ffd1e8;
+  opacity:0;
+  pointer-events:none;
+  z-index:5;
+  text-shadow:
+    0 0 15px rgba(255,182,193,0.8),
+    0 0 40px rgba(255,105,180,0.9);
+}
+
+.fireworks-name.show{
+  animation:nameReveal 3s ease forwards;
+}
+
+@keyframes nameReveal{
+  0%{opacity:0; transform:scale(0.7)}
+  40%{opacity:1; transform:scale(1.1)}
+  100%{opacity:0; transform:scale(1)}
+}
+/* Secret photo styling */
+.secret-photo{
+  width:180px;
+  max-width:90%;
+  border-radius:18px;
+  margin:0 auto 1rem;
+  display:block;
+  opacity:0;
+  filter:blur(6px);
+  transform:scale(0.95);
+  transition:0.8s ease;
+  box-shadow:
+    0 12px 30px rgba(255,182,193,0.35),
+    0 0 20px rgba(255,255,255,0.15);
+}
+
+/* Reveal photo on unlock */
+.secret-box.unlocked .secret-photo{
+  opacity:1;
+  filter:blur(0);
+  transform:scale(1);
+}
+</style>
+</head>
+<body>
+<!-- Night Sky -->
+<div class="stars">
+</div>
+<!-- Effects Layer -->
+<div class="corner-balloons left">
+</div>
+<div class="corner-balloons right">
+</div>
+<canvas id="confetti">
+</canvas>
+
+<audio id="typeSound" preload="auto"> 
+<source src="https://cdn.pixabay.com/download/audio/2022/03/10/audio_38c1dfc6c4.mp3">
+</audio>
+<audio id="bgm" loop>
+<source src="https://cdn.pixabay.com/download/audio/2022/11/04/audio_96c4a7a2b5.mp3">
+</audio>
+<!-- PAGE 1 -->
+<section class="active" id="page1"> 
+<div class="card"><h1>WISH YOU MANY MANYYYYY MANYYYYYYY MOOOOOREEEEE HAAAPPPYYYYYY RETURNS OF THE DAY KANNAYAAAAAA💗</h1>
+
+
+
+<img src="https://media.giphy.com/media/od5H3PmEG5EVq/giphy.gif" class="gif" alt="hug">
+
+
+<p class="typing-text">
+<span>Today is your day.</span><br>
+
+<span>A day to celebrate you.</span><br>
+
+<span>A day my heart feels extra grateful.</span>
+
+</p>
+<button class="btn" onclick="goTo(2)"></button>
+
+  </div>
+</section>
+<!-- PAGE 2 -->
+<section id="page2"> 
+<div class="card">
+<h2>A Little Note for You 💌</h2>
+
+<img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" alt="Chibi couple cutting cake" class="cake-sticker chibi">
+
+<p class="typing-text">
+  <span>I may not always say it out loud,</span><br>
+  <span>but you mean more to me than you know �</span><br><br>
+
+  <span>I honestly don't have enough words to explain</span><br>
+  <span>how lucky I feel to have you in my life.</span><br>
+  <span>From the very beginning, you've brought</span><br>
+  <span>warmth, comfort, and happiness into my days.</span><br><br>
+
+  <span>The moments we've shared together after long distance,</span><br>
+  <span>big or small, mean more to me than you know.</span><br>
+  <span>Each laugh, each conversation,</span><br>
+  <span>and every memory holds a special place in my heart.</span><br><br>
+
+  <span>Your presence makes my days lighter,</span><br>
+  <span>and my heart calmer.</span>
+</p>
+
+
+
+<div class="nav">
+
+  <button class="btn" onclick="goTo(1)"> ◀️</button>
+
+  <button class="btn" onclick="goTo(3)">⏭️</button>
+
+</div>
+
+  </div>
+</section>
+<!-- PAGE 3 -->
+<section id="page3"> 
+<div class="card">
+<h2>My Home 🙆‍♀️🤍</h2>
+ <img src="https://media.giphy.com/media/l4FGpP4lxGGgK5CBW/giphy.gif" class="couple-gif" alt="Couple Hug">
+<p class="typing-text">
+  <span>You've taught me so much just by being yourself.</span><br>
+  <span>Your presence makes my life brighter, calmer, and fuller.</span><br><br>
+
+  <span>When I look back at our journey so far,</span><br>
+  <span>I feel overwhelmed in the best way.</span><br>
+  <span>Grateful for every moment we've spent together,</span><br>
+  <span>and excited for all the memories still waiting for us.</span><br><br>
+
+  <span>Your hugs feel safe.</span><br>
+  <span>Your smile feels like home.</span><br><br>
+
+  <span>I know we fight a lot,</span><br>
+  <span>but no matter where life takes us,</span><br>
+  <span>I am grateful and so, so proud of you</span><br>
+  <span>today and always, Kannayaaaaa 😘🫂</span><br><br>
+
+  <span>Happy Birthday, love.</span><br>
+  <span>I'm so lucky to call you mine !!! </span><br>
+  <span>Lots of love, Bangaram </span>
+</p>
+<button class="btn" onclick="goTo(2)">◀️</button>
+<button class="btn" onclick="goTo(4)">⏭️</button>
+
+  </div>
+</section>
+<!-- PAGE 4 -->
+<section id="page4">
+<div class="card">
+<h2>Just a Little More....🤏</h2>
+
+<img src="https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif" class="gif" alt="couple"><br><br>
+
+  <p class="typing-text">
+  <span>On your birthday, I just hope you feel</span><br>
+  <span>how loved and appreciated you truly are.</span><br><br>
+
+  <span>May your birthday bring you lots of joy,</span><br>
+  <span>smiles, and wonderful memories.</span><br><br>
+
+  <span>Enjoy your day,</span><br>
+  <span>and may the coming year be full of</span><br>
+  <span>new opportunities and achievements.</span><br><br>
+
+  <span>Heheeee �</span>
+</p>
+<button class="btn" onclick="goTo(3)">◀️</button>
+  <button class="btn" onclick="goTo(5)">⏭️</button>
+
+  </div>
+</section>
+<!-- PAGE 5 : FINAL SURPRISE -->
+<section id="page5">
+<div class="card">
+<h2 class="glow">Pinky Promise🤞</h2>
+
+<p class="typing-text">
+  <span>This night sky holds a small promise </span><br><br>
+
+  <span>No matter how busy life gets,</span><br>
+  <span>no matter where we are,</span><br>
+  <span>you will always be someone I silently pray for,</span><br>
+  <span>smile about, and feel grateful for Nana.☺️☺️</span><br><br>
+
+  <span>You are my calm in chaos,</span><br>
+  <span>my comfort in silence,</span><br>
+  <span>and my favorite thought</span><br>
+  <span>at the end of the day </span><br><br>
+
+  <span>This birthday isn't special because of the date,</span><br>
+  <span>it's special because YOU EXIST!!! 😩✨</span>
+</p>
+<button class="btn" onclick="goTo(4)">◀️</button>
+<button class="btn" onclick="goTo(6)">⏭️</button>
+</div>
+</section>
+<!-- PAGE 6 : FINAL -->
+<section id="page6"> 
+<div class="card">
+<h2></h2>
+<h1 class="heartbeat" style="margin-top:2rem;color:#ffd1e8;">
+
+You & Me
+
+Belong Together!!!
+
+Always 
+     &
+Forever ♾️ 
+
+</h1>
+<div class="secret-box" onclick="unlockSecret()">
+
+  <p class="secret-text" id="secretText">
+ You are not just a part of my life,
+you are the reason it feels so full.
+My heart chose you quietly,
+and it keeps choosing you every day.💓
+  </p>
+
+  <span class="secret-hint">Tap to unlock </span>
+</div>
+<button class="btn" onclick="goTo(5)">◀️</button>
+<button class="btn" onclick="goTo(1)">Replay↩️</button>
+
+  </div>
+</section>
+<div class="shooting-stars" id="shootingStars"></div>
+<div class="fireworks-name" id="finalName">
+  SURYA😙❤️
+</div>
+<script>
+  
+let musicStarted = false;
+  
+function playMusic(){
+  
+  if(musicStarted) return;
+  
+  musicStarted = true;
+  
+  const music=document.getElementById("bgm");
+  
+  music.volume = 0.35;
+  
+  music.play().catch(()=>{});
+  
+}
+  
+
+  
+/* Typing Sound */
+  
+const typeSound = document.getElementById("typeSound");
+  
+
+  
+/* Line-by-line typing */
+  
+function typeLines(container, speed = 35){
+  
+  const lines = [...container.querySelectorAll("span")];
+  
+  container.innerHTML = "";
+  
+  let lineIndex = 0;
+  
+
+  
+  function typeLine(){
+  
+    if(lineIndex >= lines.length) return;
+  
+
+  
+    const line = document.createElement("div");
+  
+    line.className = "typing-line typing";
+  
+    container.appendChild(line);
+  
+
+  
+    let text = lines[lineIndex].innerText;
+  
+    let i = 0;
+  
+
+  
+    const interval = setInterval(()=>{
+  
+      line.innerText += text.charAt(i);
+  
+      if(i % 2 === 0){
+  typeSound.currentTime = 0;
+  typeSound.play().catch(()=>{});
+  if(navigator.vibrate) navigator.vibrate(10);
+}
+      if(i >= text.length){
+  
+        clearInterval(interval);
+  
+        line.classList.remove("typing");
+  
+        lineIndex++;
+  
+        setTimeout(typeLine, 500);
+  
+      }
+  
+    }, speed);
+  
+  }
+  
+
+  
+  typeLine();
+  
+}
+  
+
+  
+function startTyping(page){
+  const section = document.getElementById("page"+page);
+  if(!section) return;
+
+  const textEl = section.querySelector(".typing-text");
+  if(textEl){
+    textEl.innerHTML = textEl.dataset.original || textEl.innerHTML;
+    textEl.dataset.original = textEl.innerHTML;
+    typeLines(textEl);
+  }
+}
+  
+
+  
+/* Navigation */
+  
+function goTo(page){
+  document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+  document.getElementById("page"+page).classList.add("active");
+
+  playMusic();
+  launchConfetti();
+  startTyping(page);
+
+  if(page === 5){
+    launchShootingStars();
+  }
+}
+  
+/* Confetti (unchanged) */
+  
+const canvas=document.getElementById("confetti");
+  
+const ctx=canvas.getContext("2d");
+  
+const colors=["#ffb6c1","#ffd6e8","#c6d8ff","#fff1b8"];
+  
+
+  
+function resize(){
+  
+  canvas.width=innerWidth;
+  
+  canvas.height=innerHeight;
+  
+}
+  
+resize();
+  
+addEventListener("resize",resize);
+  
+
+  
+let confetti=[];
+  
+function launchConfetti(){
+  
+  confetti=[];
+  
+  for(let i=0;i<80;i++){
+  
+    confetti.push({
+  
+      x:Math.random()*canvas.width,
+  
+      y:-20,
+  
+      r:Math.random()*4+2,
+  
+      dy:Math.random()*2+1
+  
+    });
+  
+  }
+  
+}
+  
+
+  
+function animate(){
+  
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  
+  confetti.forEach(c=>{
+  
+    ctx.beginPath();
+  
+    ctx.arc(c.x,c.y,c.r,0,Math.PI*2);
+  
+    ctx.fillStyle=colors[Math.floor(Math.random()*colors.length)];
+  
+    ctx.fill();
+  
+    c.y+=c.dy;
+  
+  });
+  
+  requestAnimationFrame(animate);
+  
+}
+  
+animate();
+  
+
+  
+/* Start page 1 typing */
+  
+startTyping(1);
+  function launchShootingStars(){
+  const container = document.getElementById("shootingStars");
+  if(!container) return;
+
+  const interval = setInterval(()=>{
+    const star = document.createElement("div");
+    star.className = "shooting-star";
+    star.style.top = Math.random()*40 + "vh";
+    star.style.left = Math.random()*100 + "vw";
+    container.appendChild(star);
+
+    setTimeout(()=>star.remove(),1500);
+  }, 800);
+
+  setTimeout(()=>clearInterval(interval), 7000);
+}
+function unlockSecret(){
+  const box = document.querySelector(".secret-box");
+  if(!box.classList.contains("unlocked")){
+    box.classList.add("unlocked");
+    launchFireworks(); // trigger finale
+  }
+}
+function launchFireworks(){
+  const name = document.getElementById("finalName");
+  name.classList.add("show");
+
+  for(let i=0;i<3;i++){
+    setTimeout(launchConfetti, i*800);
+  }
+
+  setTimeout(()=>name.classList.remove("show"), 3500);
+}
+document.addEventListener("click", ()=>{
+  const bgm = document.getElementById("bgm");
+  if(bgm && bgm.paused){
+    bgm.volume = 0.35;
+    bgm.play().catch(()=>{});
+  }
+},{ once:true });
+</script>
+</body>
+</html>
